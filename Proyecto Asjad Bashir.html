@@ -1,0 +1,164 @@
+<!-- Nombres y apellidos: [Asjad Bashir] -->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  
+  <title>Areeta tek</title>
+
+  <!-- Enlace a la hoja de estilos -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <!-- ============================================================
+       CABECERA
+       Contiene el nombre del negocio y el menú de navegación.
+       ============================================================ -->
+  <header>
+
+    
+    <div class="logo">Areeta tek</div>
+
+    <!-- Botón de menú para móvil (solo visible en pantallas pequeñas) -->
+    <button class="menu-toggle" id="menu-toggle">☰ Menú</button>
+
+    
+    <nav id="navegacion">
+      <a href="#servicios">Servicios</a>
+      <a href="#sobre_nosotros">Sobre nosotros</a>
+      <a href="#contacto">Contacto</a>
+
+      <!-- otros enlaces -->
+    </nav>
+
+  </header>
+
+
+  <!-- ============================================================
+       SECCIÓN HERO (BIENVENIDA)
+       La primera sección que ve el usuario al entrar.
+       ============================================================ -->
+  <section id="hero">
+
+    
+    <h1> Areeta tek</h1>
+    <p>Bienvenido a Areeta tek, tu destino para soluciones de movilidad innovadoras. Nos especializamos en ofrecer
+      productos de alta calidad y un servicio excepcional que supera las expectativas de nuestros clientes..</p>
+
+    <!-- Botón que lleva al formulario de contacto -->
+    <a href="#contacto" class="boton">Contáctanos</a>
+
+  </section>
+
+
+  <!-- ============================================================
+       SECCIÓN SERVICIOS / PRODUCTOS
+       Tres tarjetas con lo que ofrece tu negocio.
+       ============================================================ -->
+  <section id="servicios">
+
+    <h2>Nuestros servicios</h2>
+
+    <div class="tarjetas">
+
+      
+      <div class="tarjeta">
+        <div class="Reparacion_movil"><img src="images/Reparacion movil.jpg" alt="Reparando móvil"></div>
+        <h3>Reparaciónes</h3>
+        <p>Ofrecemos servicios de reparación de alta calidad para todos tus dispositivos móviles.</p>
+      </div>
+
+
+      <div class="tarjeta">
+        <div class="Accesorios"><img src="images/accesorios moviles.webp" alt="Accesorios de móviles"></div>
+        <h3>Accesorios</h3>
+        <p>Ofrecemos una amplia gama de accesorios para todos tus dispositivos móviles.</p>
+      </div>
+
+      <div class="tarjeta">
+        <div class="Recargas"><img src="images/Operadores de tarjeta sim.webp" alt="Operadores de tarjeta sim"></div>
+        <h3>Recargas</h3>
+        <p>Ofrecemos servicios de recarga de todos los operadores.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ============================================================
+       SECCIÓN SOBRE NOSOTROS
+       Un párrafo presentando el negocio.
+       ============================================================ -->
+  <section id="nosotros">
+
+    <h2>Sobre nosotros</h2>
+
+    
+    <p>En Areeta Tek nos dedicamos a cuidar de tu dispositivo móvil como si fuera nuestro. Ofrecemos:
+<ul>
+  <li>🔧 Reparación profesional de móviles de todas las marcas y modelos</li>
+  <li>📱 Amplio stock de accesorios: fundas, protectores de pantalla, cargadores y más</li>
+  <li>📶 Recargas y gestiones con todas las operadoras</li>
+  <li>💡 Asesoramiento técnico personalizado y sin compromiso</li>
+</ul>
+
+Nos caracterizamos por un servicio rápido, garantizado y con precios transparentes. ¡Ven a visitarnos y descubre por qué somos tu tienda de confianza!</p>
+
+  </section>
+
+
+  <!-- ============================================================
+       SECCIÓN CONTACTO
+       Formulario con nombre, email y mensaje.
+       ============================================================ -->
+  <section id="contacto">
+
+    <h2>Contacto</h2>
+    <p>¿Tienes alguna pregunta? Escríbenos y te respondemos lo antes posible.</p>
+
+    <!-- Formulario de contacto -->
+    <form id="formulario-contacto" action="https://formspree.io/f/mnqvkwqv" method="POST">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+
+      <label for="email" mailto:asjadbashir12@gmail.com>Email:</label>
+      <input type="email" id="email" name="_replyto" required placeholder="Tu email">
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribe tu mensaje"></textarea>
+
+      <button type="submit" class="boton">Enviar mensaje</button>
+    </form>
+
+    
+    <!-- No borres este div, aunque ahora esté vacío -->
+    <div id="confirmacion"></div>
+
+  </section>
+
+
+  <!-- ============================================================
+       PIE DE PÁGINA
+       ============================================================ -->
+  <footer>
+
+    
+    <p>&copy; 2023 Areeta tek. Todos los derechos reservados.</p>
+    <p> <a href="mailto:asjadbashir12@gmail.com">contacto@tunegocio.es</a></p>
+
+  </footer>
+
+
+  <!-- Enlace al archivo JavaScript (siempre antes de cerrar </body ) -->
+  <script src="js/javascript.js"></script>
+
+</body>
+
+</html>
